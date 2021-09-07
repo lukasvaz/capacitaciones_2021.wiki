@@ -1,6 +1,19 @@
 Welcome to the capacitaciones_2021 wiki!
+# Bitácora semanal 1 : Creación de mapa propio
+El desafío realizado esta semana fue la creación de un mapa propio, el cual debía de contener como mínimo 1 objeto de adorno, 8 patos en diferentes 
+posiciones y una baldosa de pasto. El cumplimiento de los requisitos mínimos no representó una gran dificultad , puesto que la presentación/guía expuesta 
+en la capacitación fue de bastante ayuda, además que el código de los mapas de ejemplo fueron bastante auto explicativos por lo que correspondieron a un 
+buen acercamiento para poder enfrentar el desafío. 
+Algo que representó una mayor dificultad fue entender la orientación de los objetos dentro del mapa, puesto que el punto de partida del observador no 
+necesariamente es desde el (0,0), sin embargo, a medida que se instalaban puntos de referencia en el mapa y con la vista superior de este ,fue mucho más 
+fácil entender su orientación. 
+
+Un aspecto por mejorar (que no corresponde a los requisitos mínimos) es la introducción de objetos y texturas ajenas a las predeterminadas, ya que al 
+introducir objetos de diferentes tamaños y extensión el programa disparaba un error.
+A partir del cumplimiento de este desafío fue posible lograr un primer acercamiento con el Gym-Duckiebot el cual será fundamental a lo largo de este 
+proceso. Por otra parte se logró el entendimiento del funcionamiento interno de los diversos mapas ya contenidos en el archivo (existencia de tiles, meshes, arrays que determinan la posición en el mapa, etc) pudiendo lograr una extensión a la creación de mapas propios que cumplan con ciertos requisitos específicos para futuras pruebas .
 
 
-# Bitácora semana 2 : Agregando movimientos al Duckiebot
+# Bitácora semanal 2 : Agregando movimientos al Duckiebot
 
-### El desafío de esta semana correspondía a  la creación de un repositorio en github el cual será de utilidad para el resto de las capacitaciones, además de  aprender cómo ir subiendo nuestras actualizaciones al repositorio (utilizando comandos add, commit y push). Por otro lado, se trabajo en el archivo  mov_duckiebot.py  en el cual se aprendió cómo controlar los movimientos del duckiebot. Lo más desafiante fue entender el proceso de cómo funciona github y para qué sirve cada comando, sin embargo fue fácil  de lograr una vez se revisó nuevamente la capacitación semanal. Por otro lado  controlar el duckiebot  fue bastante intuitivo y muy fácil de implementar una vez se fueron entendiendo los parámetros asociados a los movimientos, pudiendo lograr que se mueva hacia adelante , hacia la derecha , hacia la izquerda , en reversa  y girar en su propio eje en ambos sentidos , también se logró que se moviera a diferentes velocidades. Una concepto a mejorar es lograr que el duckiebot detecte  dos teclas a la vez para así moverlo más facilmente mediante la combinación de teclas "a", "s","d" y "w". 
+ El desafío de esta semana correspondía a  la creación de un repositorio en github el cual será de utilidad para el resto de las capacitaciones, además de  aprender cómo ir subiendo nuestras actualizaciones al repositorio (utilizando comandos add, commit y push). Por otro lado, se trabajo en el archivo  mov_duckiebot.py  en el cual se aprendió cómo controlar los movimientos del duckiebot. Lo más desafiante fue entender el proceso de cómo funciona github y para qué sirve cada comando, sin embargo fue fácil  de lograr una vez se revisó nuevamente la capacitación semanal. Por otro lado  controlar el duckiebot  fue bastante intuitivo y muy fácil de implementar una vez se fueron entendiendo los parámetros asociados a los movimientos, pudiendo lograr que se mueva hacia adelante , hacia la derecha , hacia la izquerda , en reversa  y girar en su propio eje en ambos sentidos , también se logró que se moviera a diferentes velocidades. Una concepto a mejorar es lograr que el duckiebot detecte  dos teclas a la vez para así moverlo más facilmente mediante la combinación de teclas "a", "s","d" y "w". 
